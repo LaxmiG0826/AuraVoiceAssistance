@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Aura Assistant</string>
+    <string name="tile_label">Ask Aura</string>
+    <string name="notification_listener_label">Aura Notification Reader</string>
+    <string name="wake_word_channel_name">Wake Word Listening</string>
+    <string name="reminder_channel_name">Aura Reminders</string>
+</resources>
